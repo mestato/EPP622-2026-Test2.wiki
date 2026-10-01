@@ -18,3 +18,5 @@ More text.
 ```
 here is some code
 ```
+
+here is a `directory` in some text.
