@@ -14,3 +14,7 @@ More text.
 
 1. list item 1
 2. list item 2
+
+```
+here is some code
+```
