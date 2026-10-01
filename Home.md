@@ -8,3 +8,9 @@ Hi here is some content.
 ### smaller heading
 
 More text.
+
+* bullet 1
+* bullet 2
+
+1. list item 1
+2. list item 2
