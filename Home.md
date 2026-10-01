@@ -6,9 +6,9 @@
 
 **Each command needs a comment.** What are you running and why? No need to be too long, but something like "Running FastQC to check the quality of the reads."
 
-Your Name: -
+Your Name: Meg
 
-Server: -
+Server: sphinx
 
 Repository URL: -
 
@@ -19,6 +19,8 @@ Create directory and symbolically link provided files.
 ```bash
 commands
 ```
+
+[[Step 1: Quality Control ]]
 
 ## Step 1: Quality Control (FastQC + MultiQC)
 
